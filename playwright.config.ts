@@ -1,0 +1,14 @@
+import { defineConfig, devices } from "@playwright/test";
+
+export default defineConfig({
+  testDir: "./e2e",
+  fullyParallel: false,
+  retries: 0,
+  timeout: 60_000,
+  use: {
+    baseURL: "http://localhost:5173",
+    trace: "on-first-retry",
+  },
+  // Servers started by `bun run e2e` (scripts/e2e.ts) — Playwright webServer hangs on Windows kill.
+  projects: [{ name: "chromium", use: { ...devices["Desktop Chrome"] } }],
+});

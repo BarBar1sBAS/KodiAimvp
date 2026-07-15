@@ -1,0 +1,40 @@
+.page {
+  min-height: 100vh;
+  padding: 2rem;
+  background: var(--gradient-aurora);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  max-width: 64rem;
+  margin-inline: auto;
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-display);
+  color: var(--color-deep);
+}
+
+.note {
+  max-width: 64rem;
+  margin: 0 auto 1.5rem;
+  color: var(--color-muted);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1.25rem;
+  max-width: 64rem;
+  margin: 0 auto;
+}
+
+.error {
+  color: var(--color-danger);
+  max-width: 64rem;
+  margin: 1rem auto;
+}

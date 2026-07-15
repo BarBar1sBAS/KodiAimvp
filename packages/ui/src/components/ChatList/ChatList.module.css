@@ -1,0 +1,36 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: var(--space-sm);
+  margin: 0;
+  list-style: none;
+  overflow: auto;
+}
+
+.item {
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: transparent;
+  border-radius: var(--radius-sm);
+  padding: 0.65rem 0.75rem;
+  cursor: pointer;
+  color: var(--color-deep);
+  font-weight: 500;
+}
+
+.item:hover {
+  background: var(--color-light);
+}
+
+.active {
+  background: var(--color-light);
+  box-shadow: inset 3px 0 0 var(--color-primary);
+}
+
+.empty {
+  padding: var(--space-md);
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}

@@ -1,0 +1,33 @@
+.row {
+  display: flex;
+  width: 100%;
+}
+
+.user {
+  justify-content: flex-end;
+}
+
+.assistant {
+  justify-content: flex-start;
+}
+
+.bubble {
+  max-width: min(40rem, 85%);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-md);
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 0.95rem;
+}
+
+.user .bubble {
+  background: var(--gradient-brand);
+  color: #fff;
+}
+
+.assistant .bubble {
+  background: #fff;
+  border: 1px solid var(--color-border);
+  color: var(--color-neutral-dark);
+  box-shadow: var(--shadow-soft);
+}

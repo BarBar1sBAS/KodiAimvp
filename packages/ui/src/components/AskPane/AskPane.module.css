@@ -1,0 +1,64 @@
+.pane {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  height: 100%;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.title {
+  margin: 0;
+  padding: var(--space-sm) var(--space-sm) 0;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  color: var(--color-deep);
+}
+
+.lock {
+  margin: auto;
+  padding: 1rem;
+  text-align: center;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  padding: 0.5rem var(--space-sm);
+}
+
+.chip {
+  border: 1px solid var(--color-border);
+  background: var(--color-light);
+  color: var(--color-deep);
+  border-radius: 999px;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.chip:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.messages {
+  flex: 1;
+  overflow: auto;
+  padding: 0.5rem var(--space-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.emptyMsg {
+  margin: auto;
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  text-align: center;
+}

@@ -1,0 +1,19 @@
+{
+  "name": "kodiai-mvp",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "bun --env-file=.env run --filter @kodiai/api --filter @kodiai/web dev",
+    "dev:api": "bun --env-file=.env run --filter @kodiai/api dev",
+    "dev:web": "bun run --filter @kodiai/web dev",
+    "test": "bun run --filter @kodiai/ui test && bun run --filter @kodiai/api test && bun run --filter @kodiai/shared test",
+    "storybook": "bun run --filter @kodiai/ui storybook",
+    "db:migrate": "bun --env-file=.env run --filter @kodiai/api db:migrate",
+    "e2e": "bun run scripts/e2e.ts",
+    "build": "bun run --filter @kodiai/web build"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.1",
+    "typescript": "^5.8.2"
+  }
+}
